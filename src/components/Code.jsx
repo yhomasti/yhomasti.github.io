@@ -91,6 +91,30 @@ function Code() {
             </div>
           </div>
 
+          {/* Pencil Sketch & Watercolor 3D Shader */}
+          <div className="details-container color-container">
+            <div className="article-container">
+              <a href={`${base}3d_animations/gooseGirl.html`}>
+                <img
+                  src={`${base}assets/coding/PizzaParty.gif`}
+                  alt="Pencil sketch and watercolor shader render"
+                  className="project-img"
+                />
+              </a>
+            </div>
+            <h2 className="experience-sub-title">Pencil Sketch &amp; Watercolor 3D Shader</h2>
+            <p className="project-skills">Python, Maya, OpenCV</p>
+            <p className="project-meta">In progress</p>
+            <div className="btn-container">
+              <button
+                className="btn btn-color-2 project-btn"
+                onClick={() => window.location.href = `${base}3d_animations/gooseGirl.html`}
+              >
+                View Project
+              </button>
+            </div>
+          </div>
+
           {/* AR Research Project */}
           <div className="details-container color-container">
             <div className="article-container">
