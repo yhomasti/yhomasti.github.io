@@ -43,6 +43,13 @@ function Animation() {
             />
 
             <AnimationCard
+            title="Rigid Body Simulation"
+            skills="Maya 2027"
+            videoSrc={`${base}assets/3D/Animation3_RigidBodies_ThomasYi.mp4`}
+            link={`${base}3d_animations/rigid_bodies.html`}
+            />
+
+            <AnimationCard
             title="24 Hour Animation Contest 2025"
             skills="Blender"
             videoSrc={`${base}assets/3D/049 - 301Boats - 24 HOURS Animation Contest for Students 2025 - 24HOURS Animation Contest for Students (1080p, h264, youtube).mp4`}

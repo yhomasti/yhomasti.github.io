@@ -115,6 +115,34 @@ function Code() {
             </div>
           </div>
 
+          {/* Ponytail Hair Groom & Simulation */}
+          <div className="details-container color-container">
+            <div className="article-container">
+              <a href={`${base}3d_animations/xgen.html`}>
+                <video
+                  className="project-video"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  preload="metadata"
+                >
+                  <source src={`${base}assets/3D/Ponytail_Turnaround_FINAL.mp4`} type="video/mp4" />
+                </video>
+              </a>
+            </div>
+            <h2 className="experience-sub-title">Ponytail Hair Groom &amp; Simulation</h2>
+            <p className="project-skills">Maya 2027, XGen</p>
+            <div className="btn-container">
+              <button
+                className="btn btn-color-2 project-btn"
+                onClick={() => window.location.href = `${base}3d_animations/xgen.html`}
+              >
+                View Project
+              </button>
+            </div>
+          </div>
+
           {/* AR Research Project */}
           <div className="details-container color-container">
             <div className="article-container">
