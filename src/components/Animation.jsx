@@ -8,7 +8,7 @@ function Animation() {
       <p className="section__text__p1">Check out my...</p>
       <h1 className="title">Animation Portfolio</h1>
 
-      {/* Demo Reel */}
+      {/* Demo Reel 
         <div className="demo-reel-container">
         <div className="details-container color-container">
             <div className="article-container">
@@ -30,6 +30,7 @@ function Animation() {
             </div>
         </div>
         </div>
+      */}
 
       {/* Individual Projects */}
       <div className="experience-details-container">
@@ -49,7 +50,7 @@ function Animation() {
             link={`${base}3d_animations/rigid_bodies.html`}
             />
 
-            {/*
+  
 
             <AnimationCard
             title="24 Hour Animation Contest 2025"
@@ -57,7 +58,7 @@ function Animation() {
             videoSrc={`${base}assets/3D/049 - 301Boats - 24 HOURS Animation Contest for Students 2025 - 24HOURS Animation Contest for Students (1080p, h264, youtube).mp4`}
             link={`${base}3d_animations/24Hour2025.html`}
             />
-             */}
+
             {/*
             <AnimationCard
             title="11 Second Club May"
