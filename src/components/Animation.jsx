@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import PreviewVideo from './PreviewVideo';
 
 const base = import.meta.env.BASE_URL;
 
@@ -35,116 +35,88 @@ function Animation() {
       {/* Individual Projects */}
       <div className="experience-details-container">
         <div className="art-containers">
+
+          <AnimationCard
+            title='YOASOBI - "Idol" Concert'
+            skills="Maya 2027, Marvelous Designer, Arnold"
+            videoSrc={`${base}assets/3D/anim3folder/yoasobi_concert_cloth/Anim3_ThomasYi_Cloth_YOASOBI_Concert_web.mp4`}
+            link={`${base}3d_animations/yoasobi_idol.html`}
+          />
             
           <AnimationCard
             title="Fire That Thing!"
             skills="Maya 2025"
             videoSrc={`${base}assets/3D/FireThatThing.mp4`}
             link={`${base}3d_animations/fireThatThing.html`}
-            />
+          />
 
-            <AnimationCard
+          <AnimationCard
             title="Rigid Body Simulation"
             skills="Maya 2027"
             videoSrc={`${base}assets/3D/Animation3_RigidBodies_ThomasYi.mp4`}
             link={`${base}3d_animations/rigid_bodies.html`}
-            />
+          />
 
-  
-
-            <AnimationCard
+          <AnimationCard
             title="24 Hour Animation Contest 2025"
             skills="Blender"
             videoSrc={`${base}assets/3D/049 - 301Boats - 24 HOURS Animation Contest for Students 2025 - 24HOURS Animation Contest for Students (1080p, h264, youtube).mp4`}
             link={`${base}3d_animations/24Hour2025.html`}
-            />
+          />
 
-            {/*
-            <AnimationCard
+          {/*
+          <AnimationCard
             title="11 Second Club May"
             skills="Maya 2025"
             videoSrc="/assets/3D/11 Second Club May FINAL FULL QUALITY.mp4"
-            link="/3d_animations/11secondmay.html"  // Changed from /11secondMay
-            />
+            link="/3d_animations/11secondmay.html"
+          />
+          */}
 
-            */}
-
-            <AnimationCard
+          <AnimationCard
             title='"An Early April Morning"'
             skills="Maya 2025, Substance Painter, Photoshop"
             videoSrc={`${base}assets/3D/Thomas Yi - Animation 1 Final RERENDER.mp4`}
             link={`${base}3d_animations/anim1.html`}
-            />
+          />
             
-            {/*
-            <AnimationCard
+          {/*
+          <AnimationCard
             title="11 Second Club - March"
             skills="Maya 2025"
             videoSrc="/assets/3D/11SecondClubMarchFINAL.mp4"
-            link="/3d_animations/childhoodmisconception.html"  // Changed
-            />
-            */}
+            link="/3d_animations/childhoodmisconception.html"
+          />
+          */}
 
-            {/*
-            <AnimationCard
+          {/*
+          <AnimationCard
             title="AlcoholiCat"
             skills="Blender"
             videoSrc="/assets/3D/UnstableDrunkCatFilm.mp4"
-            link="/3d_animations/unstablecat.html"  // Changed
-            />
-            */}
+            link="/3d_animations/unstablecat.html"
+          />
+          */}
 
-            <AnimationCard
+          <AnimationCard
             title='"Aerial Anarchy"'
             skills="Maya 2025, After Effects, Audition"
             videoSrc={`${base}assets/3D/Talent Show COMPRESSED.mp4`}
             link={`${base}3d_animations/aerialanarchy.html`}
-            />
+          />
         </div>
       </div>
     </section>
   );
-  
 }
 
-//reusable animation card component with hover-to-play
+//reusable animation card component; preview plays only while on screen
 function AnimationCard({ title, skills, videoSrc, link }) {
-  const videoRef = useRef(null);
-
-  const handleMouseEnter = () => {
-    if (videoRef.current) {
-      videoRef.current.play().catch(err => {
-        console.log('play failed:', err);
-      });
-    }
-  };
-
-  const handleMouseLeave = () => {
-    if (videoRef.current) {
-      videoRef.current.pause();
-      videoRef.current.currentTime = 0;
-    }
-  };
-
   return (
-    <div 
-      className="details-container color-container"
-      onMouseEnter={handleMouseEnter}
-      onMouseLeave={handleMouseLeave}
-    >
+    <div className="details-container color-container">
       <div className="article-container">
         <a href={link}>
-          <video 
-            ref={videoRef}
-            className="project-video" 
-            loop 
-            muted 
-            playsInline
-            preload="metadata"
-            autoPlay
-          >
-            <source src={videoSrc} type="video/mp4" />
-          </video>
+          <PreviewVideo src={videoSrc} />
         </a>
       </div>
       <h2 className="experience-sub-title">{title}</h2>

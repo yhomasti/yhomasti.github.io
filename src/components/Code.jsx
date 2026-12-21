@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import PreviewVideo from './PreviewVideo';
 
 const base = import.meta.env.BASE_URL;
 
@@ -54,21 +55,15 @@ function Code() {
           {/* Maya Animation Offset Editor*/}
           <div className={`details-container color-container ${expandedMaya ? 'maya-expanded-card' : ''}`}>
             <div className="article-container">
-              <video 
-                className="project-video"
-                autoPlay
-                loop
-                muted
-                playsInline
+              <PreviewVideo
+                src={`${base}assets/coding/Twinning Plugin Compressed.mp4`}
                 controls={expandedMaya}
                 style={{ 
                   cursor: expandedMaya ? 'default' : 'pointer',
                   width: '100%'
                 }}
                 onClick={() => !expandedMaya && toggleMayaDemo()}
-              >
-                <source src={`${base}assets/coding/Twinning Plugin Compressed.mp4`} type="video/mp4" />
-              </video>
+              />
             </div>
             <h2 className="experience-sub-title">Maya Animation Offset Editor Plug-in</h2>
             <p className="project-skills">Python, Maya API</p>
@@ -119,16 +114,7 @@ function Code() {
           <div className="details-container color-container">
             <div className="article-container">
               <a href={`${base}3d_animations/xgen.html`}>
-                <video
-                  className="project-video"
-                  autoPlay
-                  loop
-                  muted
-                  playsInline
-                  preload="metadata"
-                >
-                  <source src={`${base}assets/3D/Ponytail_Turnaround_FINAL.mp4`} type="video/mp4" />
-                </video>
+                <PreviewVideo src={`${base}assets/3D/Ponytail_Turnaround_FINAL.mp4`} />
               </a>
             </div>
             <h2 className="experience-sub-title">Ponytail Hair Groom &amp; Simulation</h2>
@@ -143,19 +129,30 @@ function Code() {
             </div>
           </div>
 
+          {/* Concert Dress Cloth Simulation */}
+          <div className="details-container color-container">
+            <div className="article-container">
+              <a href={`${base}3d_animations/yoasobi_idol.html`}>
+                <PreviewVideo src={`${base}assets/3D/anim3folder/yoasobi_concert_cloth/Anim3_ThomasYi_Cloth_Turnaround.mp4`} />
+              </a>
+            </div>
+            <h2 className="experience-sub-title">Cloth Pattern &amp; Simulation</h2>
+            <p className="project-skills">Maya 2027, Marvelous Designer, Arnold, Crowds, Scripting, Expressions</p>
+            <div className="btn-container">
+              <button
+                className="btn btn-color-2 project-btn"
+                onClick={() => window.location.href = `${base}3d_animations/yoasobi_idol.html`}
+              >
+                View Project
+              </button>
+            </div>
+          </div>
+
           {/* AR Research Project */}
           <div className="details-container color-container">
             <div className="article-container">
               <a href={`${base}code_projects/ar_research.html`}>
-                <video
-                  className="project-video"
-                  autoPlay
-                  loop
-                  muted
-                  playsInline
-                >
-                  <source src={`${base}research/Screen Recording 2025-10-20 130337.mp4`} type="video/mp4" />
-                </video>
+                <PreviewVideo src={`${base}research/Screen Recording 2025-10-20 130337.mp4`} />
               </a>
             </div>
             <h2 className="experience-sub-title">Real-Time AR Scene Alignment</h2>
