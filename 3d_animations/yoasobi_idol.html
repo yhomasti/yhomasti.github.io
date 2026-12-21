@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concert Dress Cloth Simulation – Thomas Yi</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../mediaqueries.css">
+  <link rel="icon" href="../assets/favicon.png" type="image/png" />
+</head>
+<body>
+  <nav id="desktop-nav">
+    <div class="logo-section">
+      <a href="../" class="logo">Thomas Yi</a>
+    </div>
+    <div>
+      <ul class="nav-links">
+        <li><a href="../#about">About</a></li>
+        <li><a href="../#experience">Experience</a></li>
+        <li><a href="../#code">Technical Direction</a></li>
+        <li><a href="../#art">Animation</a></li>
+        <li><a href="../#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <nav id="hamburger-nav">
+    <div class="logo-container">
+      <div class="logo">Thomas Yi</div>
+      <button class="back-button logo-back" onclick="location.href='../#code'">← Back to Projects</button>
+    </div>
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu-links">
+        <li><a href="../#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="../#experience" onclick="toggleMenu()">Experience</a></li>
+        <li><a href="../#code" onclick="toggleMenu()">Technical Direction</a></li>
+        <li><a href="../#art" onclick="toggleMenu()">Animation</a></li>
+        <li><a href="../#contact" onclick="toggleMenu()">Contact</a></li>
+      </div>
+    </div>
+  </nav>
+
+  <section class="project-detail-container">
+    <div class="project-detail-card">
+      <h1 class="title">YOASOBI - Idol</h1>
+
+      <!-- Main concert render -->
+      <video class="project-video-sm" controls playsinline preload="metadata">
+        <source src="../assets/3D/anim3folder/yoasobi_concert_cloth/Anim3_ThomasYi_Cloth_YOASOBI_Concert_web.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <p class="project-skills">Maya 2027, Marvelous Designer, Arnold, scripting, expressions, rigging</p>
+
+      <div class="text-container">
+        <p class="project-intro"> Lilas</p>
+        <p class="project-meta">Music: アイドル by YOASOBI</p>
+        <ul>
+          <li>Patterned a tiered high-low camisole dress in Marvelous Designer from a reference photo: fitted bodice, gathered ruffle, ribbon band, and four gathered skirt tiers, layered as sheer dotted fabric over an opaque lining.</li>
+          <li>Simulated the dress against the full performance in Marvelous, tuning collision thickness, layering, and damping so the ruffles and tiers stay stable.</li>
+          <li>Populated the crowd with Arnold stand-ins to keep renders light.</li>
+          <li>Rigged stage lights with aim constraints and custom expressions to create keyable attributes such as movement speed, flash, and motion, while using the node editor to connect hue, saturation, and exposure.</li>
+        </ul>
+      </div>
+
+      <h2 class="section-subtitle">Turnaround</h2>
+      <video class="project-video-sm" controls playsinline preload="metadata">
+        <source src="../assets/3D/anim3folder/yoasobi_concert_cloth/Anim3_ThomasYi_Cloth_Turnaround.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <h2 class="section-subtitle">Stills and Process</h2>
+      <div class="image-gallery">
+        <div class="gallery-track">
+          <img src="../assets/3D/anim3folder/yoasobi_concert_cloth/ANIM3_CLOTH_10663.png" alt="Final render still" />
+          <img src="../assets/3D/anim3folder/yoasobi_concert_cloth/ANIM3_CLOTH_11264.png" alt="Final render still" />
+          <img src="../assets/3D/anim3folder/yoasobi_concert_cloth/ANIM3_CLOTH_11715.png" alt="Final render still" />
+          <img src="../assets/3D/anim3folder/yoasobi_concert_cloth/ANIM3_CLOTH_11748.png" alt="Final render still" />
+          <img src="../assets/3D/anim3folder/yoasobi_concert_cloth/Dress_FinalLook.png" alt="Final dress look" />
+          <img src="../assets/3D/anim3folder/yoasobi_concert_cloth/Marvelous_Designer_Dress_Pattern.png" alt="Dress pattern in Marvelous Designer" />
+          <img src="../assets/3D/anim3folder/yoasobi_concert_cloth/Stage_In_Maya.png" alt="Concert stage in Maya" />
+          <img src="../assets/3D/anim3folder/yoasobi_concert_cloth/aiStandInCrowd_In_Maya.png" alt="Crowd built with Arnold stand-ins in Maya" />
+        </div>
+
+        <div id="image-modal" class="image-modal hidden">
+          <span class="close-btn">&times;</span>
+          <img id="modal-image" />
+          <p id="modal-caption"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="back-button-container">
+    <button class="back-button" onclick="location.href='../#code'">← Back to Projects</button>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>
