@@ -5,6 +5,26 @@ const base = import.meta.env.BASE_URL;
 // Add new roles to the top of this list; the newest one shows first.
 const experiences = [
   {
+    id: 'redsox',
+    title: 'Data Engineering Co-op',
+    company: 'Boston Red Sox',
+    duration: 'Spring 2027',
+    skills: 'Python, SQL',
+    logo: {
+      src: `${base}assets/Boston-Red-Sox-Logo.png`, 
+      alt: 'Red Sox Logo',
+    },
+    art: {
+      //video: `${base}research/Screen%20Recording%202025-10-20%20130337.mp4`,
+      src: `${base}assets/Fenway_Park_Image.jpeg`,
+      alt: 'Fenway Park',
+    },
+    details: [
+      'Incoming Data Engineering Co-op with the Boston Red Sox, supporting Baseball Operations and Hitting research.',
+    ],
+  },
+  {
+    
     id: 'skydance',
     title: 'Jr. Game Engineering Intern',
     company: 'Skydance Interactive',
@@ -42,6 +62,7 @@ const experiences = [
       
     ],
   },
+  
   {
     id: 'realitydesign',
     title: 'Augmented Reality Research Assistant Co-op',
