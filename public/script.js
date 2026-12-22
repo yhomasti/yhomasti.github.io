@@ -355,3 +355,8 @@ document.addEventListener('DOMContentLoaded', function() {
     setInterval(rotateThoughtText, 10000);
 });
 
+// Hide the download option on every video on the page
+document.querySelectorAll('video').forEach((video) => {
+  video.setAttribute('controlsList', 'nodownload');
+  video.addEventListener('contextmenu', (e) => e.preventDefault());
+});

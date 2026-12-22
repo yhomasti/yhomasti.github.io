@@ -9,14 +9,16 @@ function PreviewVideo({ src, className = 'project-video', ...props }) {
 
   return (
     <video
-      ref={videoRef}
-      className={className}
-      loop
-      muted
-      playsInline
-      preload="metadata"
-      {...props}
-    >
+        ref={videoRef}
+        className={className}
+        loop
+        muted
+        playsInline
+        preload="metadata"
+        controlsList="nodownload"
+        onContextMenu={(e) => e.preventDefault()}
+        {...props}
+        >
       <source src={src} type="video/mp4" />
     </video>
   );
